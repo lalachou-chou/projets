@@ -1,0 +1,11 @@
+# Rapports et captures de verification locale
+/VERIFICATION.md
+/apercus/
+
+# Archive de livraison generee
+/site-projets.zip
+
+# Fichiers generes par le systeme
+.DS_Store
+Thumbs.db
+Desktop.ini
